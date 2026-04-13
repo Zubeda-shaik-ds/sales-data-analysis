@@ -8,6 +8,7 @@ The goal of this project is to:
 - Identify monthly trends
 - Understand product performance
 
+
 ## 🛠️ Tools Used
 - Python
 - Pandas
